@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "application": "Anatomy Explorer",
+  "release": "1.1.0",
+  "ecorcheCommit": "320805e06aee51e2e6f6b22533eb2a59d43f2d4d",
+  "openAnatomyNpm": {
+    "version": "0.1.0",
+    "tarball": "https://registry.npmjs.org/open-anatomy-3d/-/open-anatomy-3d-0.1.0.tgz",
+    "integrity": "sha512-2+fcvSpnxADq4q1iTeDjoK5EMN1Id7m+PalvCBVkt8qod6+OVLZKuqxBZr0T+wHQCmTlmMBcLma5CXLzdattAA=="
+  },
+  "credits": [
+    "docs/ECORCHE-ATTRIBUTION.md",
+    "docs/OPEN-ANATOMY-ATTRIBUTION.md",
+    "docs/OPEN-ANATOMY-MODEL-LICENSE.md"
+  ],
+  "files": [
+    {
+      "path": "public/models/ecorche.glb",
+      "source": "https://github.com/Charleeh/ecorche",
+      "sourceVersion": "320805e06aee51e2e6f6b22533eb2a59d43f2d4d",
+      "upstreamPath": "model/ecorche.meshopt.glb",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Unchanged upstream bytes",
+      "size": 6004016,
+      "sha256": "cc43a8b4f218bee5da78d6c1746bd21470d1d93c6878e33b4ccdbcfc7a72b98e"
+    },
+    {
+      "path": "public/models/ecorche.structures.json",
+      "source": "https://github.com/Charleeh/ecorche",
+      "sourceVersion": "320805e06aee51e2e6f6b22533eb2a59d43f2d4d",
+      "upstreamPath": "model/ecorche.structures.json",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Unchanged upstream bytes",
+      "size": 96243,
+      "sha256": "c0705d69007acad8620541998329b904daca4995cb5790eeac63344544f56a29"
+    },
+    {
+      "path": "src/ecorche.json",
+      "source": "https://github.com/Charleeh/ecorche",
+      "sourceVersion": "320805e06aee51e2e6f6b22533eb2a59d43f2d4d",
+      "upstreamPath": "model/ecorche.structures.json",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Selected fields from upstream structure catalog",
+      "size": 96243,
+      "sha256": "c0705d69007acad8620541998329b904daca4995cb5790eeac63344544f56a29"
+    },
+    {
+      "path": "public/models/anatomy-male.glb",
+      "source": "https://github.com/MervinR07/open-anatomy-3d",
+      "sourceVersion": "npm open-anatomy-3d@0.1.0",
+      "upstreamPath": "models/anatomy-male.glb",
+      "license": "CC-BY-4.0",
+      "changes": "Unchanged npm package bytes",
+      "size": 7614076,
+      "sha256": "25248bef02f0ca43eedbd25231f8b6f9681865a57016f9d5e352d407407336c7"
+    },
+    {
+      "path": "public/models/anatomy-female.glb",
+      "source": "https://github.com/MervinR07/open-anatomy-3d",
+      "sourceVersion": "npm open-anatomy-3d@0.1.0",
+      "upstreamPath": "models/anatomy-female.glb",
+      "license": "CC-BY-4.0",
+      "changes": "Unchanged npm package bytes",
+      "size": 8134732,
+      "sha256": "2eee011f8cb7a189af0757f5e287754e84276dd084faeb2daca45572942f4ce2"
+    },
+    {
+      "path": "src/organs.json",
+      "source": "https://github.com/MervinR07/open-anatomy-3d",
+      "sourceVersion": "npm open-anatomy-3d@0.1.0",
+      "upstreamPath": "catalog.json",
+      "license": "CC-BY-4.0",
+      "changes": "Selected non-joint structures, names, colors, systems, side, sex, and region",
+      "size": 20215,
+      "sha256": "7f1bda7dabfc039265af453eeda78d4506805135a0e70f9ac1a2430e47b3dfa2"
+    },
+    {
+      "path": "src/data.ts",
+      "source": "Local classification derived from the listed catalogs",
+      "sourceVersion": "1.1.0",
+      "upstreamPath": "src/ecorche.json and src/organs.json",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Chinese labels and browsing classifications with independently written UI observation prompts",
+      "size": 15611,
+      "sha256": "492fa5f35493c88bd374598db0256ffb06bfb02ea05a903444384552af81c0c9"
+    }
+  ]
+}

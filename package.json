@@ -1,0 +1,42 @@
+{
+  "name": "anatomy-explorer",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "build:site": "tsc -b && vite build --base=/3dbody/",
+    "preview": "vite preview --host 0.0.0.0",
+    "verify": "node scripts/verify-models.mjs && node scripts/verify-provenance.mjs && npm run verify:licenses",
+    "notices": "node scripts/licenses.mjs",
+    "verify:licenses": "node scripts/licenses.mjs --check",
+    "prebuild": "npm run verify",
+    "prebuild:site": "npm run verify"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.183.0",
+    "lucide-react": "^0.577.0",
+    "open-anatomy-3d": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.183.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  },
+  "description": "人体结构探索 — an open-source H5 anatomy viewer",
+  "license": "MIT AND CC-BY-SA-4.0 AND CC-BY-4.0",
+  "homepage": "https://honghe.cool/3dbody/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dongweiq/anatomy-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dongweiq/anatomy-explorer/issues"
+  }
+}
